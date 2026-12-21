@@ -206,7 +206,7 @@ Regenerate the pot after every version bump and commit it with the release: its 
   - `store-pages` loads every store page as a visitor and fails on any PHP warning text.
   - `header` keeps WooCommerce's icons grouped with the menu.
   - `template-picker` keeps store templates out of the page template list.
-- **CI** (`.github/workflows/ci.yml`) runs the linters, a check that the committed `dist/` matches a fresh build, and both suites on every pull request, on pushes to `main`, and weekly. Because it tracks WooCommerce's latest stable release, a red scheduled run with no theme change usually means a WooCommerce update; the log prints the version under test.
+- **CI** (`.github/workflows/ci.yml`) runs the linters, a check that the committed `dist/` matches a fresh build, and both suites on every pull request, on pushes to `main`, and monthly. Because it tracks WooCommerce's latest stable release, a red scheduled run with no theme change usually means a WooCommerce update; the log prints the version under test.
 - **Theme files sync into Docker with a delay on macOS.** When a spec checks a change you just made to a pattern, wait for it to show on `:8889` before trusting the result.
 
 ### Block markup must validate
