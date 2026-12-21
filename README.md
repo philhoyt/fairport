@@ -70,7 +70,7 @@ npm run test:php     # PHPUnit inside wp-env
 npm run test:e2e     # Playwright specs against the :8889 tests site
 ```
 
-CI (`.github/workflows/ci.yml`) runs the linters, a check that the committed `dist/` matches a fresh build, and both test suites on every pull request, on pushes to `main`, and weekly.
+CI (`.github/workflows/ci.yml`) runs the linters, a check that the committed `dist/` matches a fresh build, and both test suites on every pull request, on pushes to `main`, and monthly.
 
 ## Releases
 

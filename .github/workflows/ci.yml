@@ -5,10 +5,10 @@ on:
   push:
     branches:
       - main
-  # Weekly, so a WooCommerce release that breaks the theme shows up even when
+  # Monthly, so a WooCommerce release that breaks the theme shows up even when
   # no pull request is open. CI tracks WooCommerce's latest stable release.
   schedule:
-    - cron: "0 6 * * 1"
+    - cron: "0 6 1 * *"
   workflow_dispatch:
 
 permissions:
